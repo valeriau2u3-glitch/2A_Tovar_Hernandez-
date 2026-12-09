@@ -1,0 +1,16 @@
+Archivo Pro-2A-CS-01 PRO_2A_C5_01_Tovar_Hernandez.txt
+
+Algoritmo: Lavarse la cara y dientes antes de dormir.
+
+Entrada: Jabón, pasta de dientes, cepillo de dientes y agua.
+
+Proceso:
+
+1. Lavarse las manos con agua y jabón.
+2. Frotar el jabón en las manos y tallar la cara.
+3. Retirar el jabón del rostro con suficiente agua.
+4. Tomar el cepillo de dientes y poner un poco de pasta.
+5. Llevar el cepillo a la boca y tallar los dientes suavemente.
+6. Retirar el cepillo, enjuagar la boca con agua y escupir.
+
+Salida: Rostro limpio y dientes listos para descansar.
